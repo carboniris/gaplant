@@ -13,7 +13,7 @@ class Base(Module):
             "linux-firmware"
             "intel-ucode"
             "git"
-            "micro"
+            "nano"
         }
     @aur.packages
     def aur(self):
