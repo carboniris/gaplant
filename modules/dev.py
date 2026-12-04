@@ -1,5 +1,5 @@
-from decman import Module, File
-from decman.plugins import pacman, aur
+from decman import Module
+from decman.plugins import pacman
 
 class Dev(Module):
     def __init__(self):

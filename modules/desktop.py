@@ -1,4 +1,4 @@
-from decman import Module, File
+from decman import Module
 from decman.plugins import pacman, aur
 
 class Desktop(Module):

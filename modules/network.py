@@ -1,3 +1,4 @@
+from decman import Module
 from decman.plugins import pacman, systemd
 
 class Network(Module):

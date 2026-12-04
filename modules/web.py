@@ -1,5 +1,5 @@
 from decman import Module
-from decman.plugins import pacman, aur
+from decman.plugins import aur
 
 class Web(Module):
     def __init__(self):
