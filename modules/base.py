@@ -18,7 +18,6 @@ class Base(Module):
     @aur.packages
     def aur(self):
         return {
-            "yay"
             "decman"
         }
     @systemd.units

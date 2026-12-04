@@ -9,6 +9,16 @@ class Desktop(Module):
         return {
             "foot"
             "quickshell"
+            "swaync"
+            "swayosd"
+            "fuzzel"
+            "jq"
+            "swaylock"
+            "swayidle"
+            "brightnessctl"
+            "playerctl"
+            "wl-clipboard"
+            "libnotify"
         }
     @aur.packages
     def aur(self):
