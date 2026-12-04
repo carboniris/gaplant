@@ -20,7 +20,7 @@ decman.modules += [
     Audio(),
     Graphics(),
     Desktop(),
-    Web,
+    Web(),
     Dev(),
     Games()
 ]
