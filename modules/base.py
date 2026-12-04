@@ -26,3 +26,7 @@ class Base(Module):
         return {
             "systemd-boot-update.service"
         }
+    def files(self):
+        return {
+            "/etc/modprobe.d/nobeep.conf": File(content="blacklist pcspkr")
+        }
