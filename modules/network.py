@@ -8,9 +8,9 @@ class Network(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "networkmanager"
-            "openssh"
-            "tailscale"
+            "networkmanager",
+            "openssh",
+            "tailscale",
         }
 
     @systemd.units

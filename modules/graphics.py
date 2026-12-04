@@ -8,8 +8,8 @@ class Graphics(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "mesa"
-            "vulkan-intel"
-            "libva-mesa-driver"
+            "mesa",
+            "vulkan-intel",
+            "libva-mesa-driver",
             "mesa-vdpau"
         }
