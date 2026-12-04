@@ -5,7 +5,7 @@ class Graphics(Module):
     def __init__(self):
         super().__init__("graphics")
     @pacman.packages
-    def pacman(self):
+    def pacman(self) -> set[str]:
         return {
             "mesa"
             "vulkan-intel"

@@ -5,7 +5,7 @@ class Web(Module):
     def __init__(self):
         super().__init__("web")
     @aur.packages
-    def aur(self):
+    def aur(self) -> set[str]:
         return {
             "vesktop"
             "google-chrome"

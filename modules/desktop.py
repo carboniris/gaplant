@@ -5,7 +5,7 @@ class Desktop(Module):
     def __init__(self):
         super().__init__("desktop")
     @pacman.packages
-    def pacman(self):
+    def pacman(self) -> set[str]:
         return {
             "foot"
             "quickshell"
@@ -21,11 +21,11 @@ class Desktop(Module):
             "libnotify"
         }
     @aur.packages
-    def aur(self):
+    def aur(self) -> set[str]:
         return {
             "driftwm"
         }
-    def files(self):
+    def files(self) -> dict[str, decman.File]:
         return {
             
         }

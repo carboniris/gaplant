@@ -5,7 +5,7 @@ class Audio(Module):
     def __init__(self):
         super().__init__("audio")
     @pacman.packages
-    def pacman(self):
+    def pacman(self) -> set[str]:
         return {
             "pipewire"
             "pipewire-audio"

@@ -5,7 +5,7 @@ class Base(Module):
     def __init__(self):
         super().__init__("base")
     @pacman.packages
-    def pacman(self):
+    def pacman(self) -> set[str]:
         return {
             "base"
             "base-devel"
@@ -16,16 +16,16 @@ class Base(Module):
             "nano"
         }
     @aur.packages
-    def aur(self):
+    def aur(self) -> set[str]:
         return {
             "decman"
         }
     @systemd.units
-    def systemd(self):
+    def systemd(self) -> set[str]:
         return {
             "systemd-boot-update.service"
         }
-    def files(self):
+    def files(self) -> dict[str, decman.File]:
         return {
             "/etc/modprobe.d/nobeep.conf": File(content="blacklist pcspkr")
         }
