@@ -7,6 +7,7 @@ from modules.desktop import Desktop
 from modules.dev import Dev
 from modules.web import Web
 from modules.games import Games
+
 decman.execution_order = [
     "files",
     "pacman",
@@ -14,6 +15,7 @@ decman.execution_order = [
     "flatpak",
     "systemd"
 ]
+
 decman.modules += [
     Base(),
     Network(),
