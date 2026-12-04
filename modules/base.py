@@ -1,5 +1,5 @@
-from decman import Module
-from decman.plugins import pacman, aur
+from decman import Module, File
+from decman.plugins import pacman, aur, systemd
 
 class Base(Module):
     def __init__(self):
@@ -20,4 +20,9 @@ class Base(Module):
         return {
             "yay"
             "decman"
+        }
+    @systemd.units
+    def systemd(self):
+        return {
+            "systemd-boot-update.service"
         }
