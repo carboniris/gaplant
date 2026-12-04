@@ -1,5 +1,5 @@
-from decman import Module, File
-from decman.plugins import pacman, aur, systemd
+from decman import Module
+from decman.plugins import pacman, aur
 
 class Base(Module):
     def __init__(self):
@@ -20,10 +20,4 @@ class Base(Module):
         return {
             "yay"
             "decman"
-        }
-    def files(self):
-        return {
-            "/etc/fstab": File(source_file="./etc/fstab"),
-            "/boot/loader/loader.conf": File(source_file="./boot/loader.conf"),
-            "/boot/loader/entries/arch.conf": File(source_file="./boot/arch.conf")
         }
