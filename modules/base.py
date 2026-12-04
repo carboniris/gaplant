@@ -3,7 +3,7 @@ from decman.plugins import pacman, aur, systemd
 
 class Base(Module):
     def __init__(self):
-        super().__init__(name="base")
+        super().__init__("base")
     @pacman.packages
     def pacman(self):
         return {

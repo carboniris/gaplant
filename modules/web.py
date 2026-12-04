@@ -3,7 +3,7 @@ from decman.plugins import aur
 
 class Web(Module):
     def __init__(self):
-        super().__init__(name="web")
+        super().__init__("web")
     @aur.packages
     def aur(self):
         return {

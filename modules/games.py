@@ -3,7 +3,7 @@ from decman.plugins import flatpak
 
 class Games(Module):
     def __init__(self):
-        super().__init__(name="games")
+        super().__init__("games")
     @flatpak.packages
     def flatpak(self):
         return {

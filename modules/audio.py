@@ -3,7 +3,7 @@ from decman.plugins import pacman
 
 class Audio(Module):
     def __init__(self):
-        super().__init__(name="audio")
+        super().__init__("audio")
     @pacman.packages
     def pacman(self):
         return {

@@ -3,7 +3,7 @@ from decman.plugins import pacman
 
 class Graphics(Module):
     def __init__(self):
-        super().__init__(name="graphics")
+        super().__init__("graphics")
     @pacman.packages
     def pacman(self):
         return {

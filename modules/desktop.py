@@ -3,7 +3,7 @@ from decman.plugins import pacman, aur
 
 class Desktop(Module):
     def __init__(self):
-        super().__init__(name="desktop")
+        super().__init__("desktop")
     @pacman.packages
     def pacman(self):
         return {

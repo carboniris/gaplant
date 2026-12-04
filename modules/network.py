@@ -3,7 +3,7 @@ from decman.plugins import pacman, systemd
 
 class Network(Module):
     def __init__(self):
-        super().__init__(name="network")
+        super().__init__("network")
     @pacman.packages
     def pacman(self):
         return {

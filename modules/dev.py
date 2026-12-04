@@ -3,7 +3,7 @@ from decman.plugins import pacman
 
 class Dev(Module):
     def __init__(self):
-        super().__init__(name="dev")
+        super().__init__("dev")
     @pacman.packages
     def pacman(self):
         return {
