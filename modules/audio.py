@@ -8,10 +8,10 @@ class Audio(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "pipewire"
-            "pipewire-audio"
-            "pipewire-alsa"
-            "pipewire-pulse"
-            "pipewire-jack"
+            "pipewire",
+            "pipewire-audio",
+            "pipewire-alsa",
+            "pipewire-pulse",
+            "pipewire-jack",
             "wireplumber"
         }

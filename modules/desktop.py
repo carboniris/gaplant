@@ -8,17 +8,17 @@ class Desktop(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "foot"
-            "quickshell"
-            "swaync"
-            "swayosd"
-            "fuzzel"
-            "jq"
-            "swaylock"
-            "swayidle"
-            "brightnessctl"
-            "playerctl"
-            "wl-clipboard"
+            "foot",
+            "quickshell",
+            "swaync",
+            "swayosd",
+            "fuzzel",
+            "jq",
+            "swaylock",
+            "swayidle",
+            "brightnessctl",
+            "playerctl",
+            "wl-clipboard",
             "libnotify"
         }
 

@@ -8,6 +8,6 @@ class Dev(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "code"
+            "code",
             "qt6-tools"
         }

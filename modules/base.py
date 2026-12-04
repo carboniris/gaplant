@@ -8,12 +8,12 @@ class Base(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
-            "base"
-            "base-devel"
-            "linux"
-            "linux-firmware"
-            "intel-ucode"
-            "git"
+            "base",
+            "base-devel",
+            "linux",
+            "linux-firmware",
+            "intel-ucode",
+            "git",
             "nano"
         }
 

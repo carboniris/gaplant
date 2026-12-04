@@ -8,6 +8,6 @@ class Web(Module):
     @aur.packages
     def aur(self) -> set[str]:
         return {
-            "vesktop"
+            "vesktop",
             "google-chrome"
         }
