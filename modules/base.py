@@ -12,8 +12,6 @@ class Base(Module):
             "linux"
             "linux-firmware"
             "intel-ucode"
-            "btrfs-progs"
-            "snapper"
             "git"
             "micro"
             "sudo"
