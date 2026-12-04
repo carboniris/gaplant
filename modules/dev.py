@@ -7,7 +7,6 @@ class Dev(Module):
     @pacman.packages
     def pacman(self):
         return {
-            "hub"
             "code"
             "qt6-tools"
         }
