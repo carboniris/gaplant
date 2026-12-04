@@ -14,7 +14,6 @@ class Base(Module):
             "intel-ucode"
             "git"
             "micro"
-            "sudo"
         }
     @aur.packages
     def aur(self):
