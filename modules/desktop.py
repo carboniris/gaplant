@@ -8,6 +8,7 @@ class Desktop(Module):
     @pacman.packages
     def pacman(self) -> set[str]:
         return {
+            "uwsm",
             "foot",
             "quickshell",
             "swaync",
@@ -26,9 +27,4 @@ class Desktop(Module):
     def aur(self) -> set[str]:
         return {
             "driftwm"
-        }
-
-    def files(self) -> dict[str, decman.File]:
-        return {
-            
         }

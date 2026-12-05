@@ -1,4 +1,5 @@
 import decman
+from decman.plugins import aur
 from modules.base import Base
 from modules.network import Network
 from modules.audio import Audio
@@ -7,6 +8,7 @@ from modules.desktop import Desktop
 from modules.dev import Dev
 from modules.web import Web
 from modules.games import Games
+from modules.apps import Apps
 
 decman.execution_order = [
     "files",
@@ -16,6 +18,8 @@ decman.execution_order = [
     "systemd"
 ]
 
+decman.aur.build_dir = "/var/tmp/decman/build"
+
 decman.modules += [
     Base(),
     Network(),
@@ -24,5 +28,6 @@ decman.modules += [
     Desktop(),
     Web(),
     Dev(),
-    Games()
+    Games(),
+    Apps()
 ]

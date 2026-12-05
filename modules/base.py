@@ -1,5 +1,5 @@
 from decman import Module, File
-from decman.plugins import pacman, aur, systemd
+from decman.plugins import pacman, aur, flatpak, systemd
 
 class Base(Module):
     def __init__(self):
@@ -14,7 +14,8 @@ class Base(Module):
             "linux-firmware",
             "intel-ucode",
             "git",
-            "nano"
+            "nano",
+            "flatpak"
         }
 
     @aur.packages
@@ -29,7 +30,13 @@ class Base(Module):
             "systemd-boot-update.service"
         }
 
-    def files(self) -> dict[str, decman.File]:
+    @flatpak.packages
+    def flatpak(self) -> set[str]:
+        return {
+            "com.github.tchx84.Flatseal"
+        }
+
+    def files(self) -> dict[str, File]:
         return {
             "/etc/modprobe.d/nobeep.conf": File(content="blacklist pcspkr")
         }

@@ -1,4 +1,4 @@
-from decman import Module
+from decman import Module, File, Directory
 from decman.plugins import pacman
 
 class Dev(Module):
@@ -10,4 +10,14 @@ class Dev(Module):
         return {
             "code",
             "qt6-tools"
+        }
+
+    def files(self) -> dict[str, File]:
+	    return {
+          "/home/iris/.bashrc": File(source_file="./dots/.bashrc", owner="iris")
+        }
+
+    def directories(self) -> dict[str, Directory]:
+        return {
+            "/home/iris/.config/bashrc.d": Directory(source_directory="./dots/bashrc.d", owner="iris")
         }
